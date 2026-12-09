@@ -286,6 +286,9 @@ Default:
   "azure_event_grid_mqtt": {
     "zone_name": "privatelink.ts.eventgrid.azure.net"
   },
+  "azure_event_hubs_partitioned": {
+    "zone_name": "privatelink.eventhubs.azure.net"
+  },
   "azure_fabric": {
     "zone_name": "privatelink.fabric.microsoft.com"
   },
@@ -387,6 +390,9 @@ Default:
   },
   "azure_search": {
     "zone_name": "privatelink.search.windows.net"
+  },
+  "azure_service_bus_partitioned": {
+    "zone_name": "privatelink.servicebus.azure.net"
   },
   "azure_service_hub": {
     "zone_name": "privatelink.servicebus.windows.net"

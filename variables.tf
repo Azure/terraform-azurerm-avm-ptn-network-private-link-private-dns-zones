@@ -91,6 +91,12 @@ variable "private_link_private_dns_zones" {
     azure_service_hub = {
       zone_name = "privatelink.servicebus.windows.net"
     }
+    azure_event_hubs_partitioned = {
+      zone_name = "privatelink.eventhubs.azure.net"
+    }
+    azure_service_bus_partitioned = {
+      zone_name = "privatelink.servicebus.azure.net"
+    }
     azure_data_factory = {
       zone_name = "privatelink.datafactory.azure.net"
     }
