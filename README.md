@@ -370,6 +370,9 @@ Default:
   "azure_power_bi_power_query": {
     "zone_name": "privatelink.tip1.powerquery.microsoft.com"
   },
+  "azure_power_bi_power_query_prod": {
+    "zone_name": "privatelink.prod.powerquery.microsoft.com"
+  },
   "azure_power_bi_tenant_analysis": {
     "zone_name": "privatelink.analysis.windows.net"
   },

@@ -139,6 +139,9 @@ variable "private_link_private_dns_zones" {
     azure_power_bi_power_query = {
       zone_name = "privatelink.tip1.powerquery.microsoft.com"
     }
+    azure_power_bi_power_query_prod = {
+      zone_name = "privatelink.prod.powerquery.microsoft.com"
+    }
     azure_databricks_ui_api = {
       zone_name = "privatelink.azuredatabricks.net"
     }
